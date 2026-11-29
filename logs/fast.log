@@ -1,0 +1,17 @@
+11/29/2026-08:35:15.255830  [**] [1:1000001:1] CUSTOM IDS: ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.15:8 -> 10.0.2.15:0
+11/29/2026-08:35:16.286130  [**] [1:1000001:1] CUSTOM IDS: ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.15:8 -> 10.0.2.15:0
+11/29/2026-08:35:17.308463  [**] [1:1000001:1] CUSTOM IDS: ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.15:8 -> 10.0.2.15:0
+11/29/2026-08:35:25.309134  [**] [1:1000002:1] CUSTOM IDS: Port Scan Detected (TCP SYN) [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:64564 -> 10.0.2.15:23
+11/29/2026-08:35:27.312294  [**] [1:1000002:1] CUSTOM IDS: Port Scan Detected (TCP SYN) [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:64566 -> 10.0.2.15:3389
+11/29/2026-08:38:42.816015  [**] [1:1000002:1] CUSTOM IDS: Port Scan Detected (TCP SYN) [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:46072 -> 10.0.2.15:22
+11/29/2026-08:38:42.816015  [**] [1:1000003:1] CUSTOM IDS: Possible SSH Brute Force [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:46072 -> 10.0.2.15:22
+11/29/2026-08:40:18.246301  [**] [1:1000004:1] CUSTOM IDS: HTTP Admin Panel Access [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:57246 -> 10.0.2.15:8080
+11/29/2026-08:40:18.246324  [**] [1:2034636:2] ET INFO Python SimpleHTTP ServerBanner [**] [Classification: Misc activity] [Priority: 3] {TCP} 10.0.2.15:8080 -> 10.0.2.15:57246
+11/29/2026-12:07:17.327601  [**] [1:1000001:1] CUSTOM IDS: ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.15:8 -> 10.0.2.15:0
+11/29/2026-12:07:18.330065  [**] [1:1000001:1] CUSTOM IDS: ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.15:8 -> 10.0.2.15:0
+11/29/2026-12:07:25.117986  [**] [1:1000002:1] CUSTOM IDS: Port Scan Detected (TCP SYN) [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:33267 -> 10.0.2.15:80
+11/29/2026-12:07:27.121278  [**] [1:1000002:1] CUSTOM IDS: Port Scan Detected (TCP SYN) [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:33269 -> 10.0.2.15:443
+11/29/2026-12:16:10.956061  [**] [1:1000001:1] CUSTOM IDS: ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.15:8 -> 10.0.2.15:0
+11/29/2026-12:16:11.973903  [**] [1:1000001:1] CUSTOM IDS: ICMP Ping Detected [**] [Classification: (null)] [Priority: 3] {ICMP} 10.0.2.15:8 -> 10.0.2.15:0
+11/29/2026-12:16:14.017821  [**] [1:1000002:1] CUSTOM IDS: Port Scan Detected (TCP SYN) [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:40049 -> 10.0.2.15:3389
+11/29/2026-12:16:16.019713  [**] [1:1000002:1] CUSTOM IDS: Port Scan Detected (TCP SYN) [**] [Classification: (null)] [Priority: 3] {TCP} 10.0.2.15:40051 -> 10.0.2.15:23
